@@ -1,0 +1,46 @@
+/* Кастомные цвета */
+:root {
+    --primary-green: #67BA80;
+    --beige-color: #F4E8D3;
+    --dark-text: #333333;
+    --border-color: #E0D5C0;
+}
+
+/* Зеленые кнопки */
+.uk-button-green {
+    background-color: var(--primary-green) !important;
+    color: white !important;
+    border: 1px solid #5AA870;
+}
+
+.uk-button-green:hover {
+    background-color: #5AA870 !important;
+    color: white !important;
+}
+
+.uk-button-green:focus {
+    background-color: #5AA870 !important;
+    color: white !important;
+    outline: none;
+}
+
+/* Активный пункт меню */
+.uk-navbar-nav > li.uk-active > a {
+    color: var(--primary-green) !important;
+    border-bottom: 2px solid var(--primary-green);
+}
+
+/* Бежевые карточки */
+.uk-beige-card {
+    background-color: var(--beige-color) !important;
+    border: 1px solid var(--border-color) !important;
+    border-radius: 8px !important;
+    color: var(--dark-text) !important;
+}
+
+/* Бежевый хэддер */
+.uk-beige-header {
+    background-color: var(--beige-color) !important;
+    border-bottom: 1px solid var(--border-color) !important;
+    color: var(--dark-text) !important;
+}
